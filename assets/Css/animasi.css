@@ -1,0 +1,12 @@
+.content {
+  opacity: 0;
+}
+
+.content.fade-in {
+  animation: pageIn 0.7s ease-out forwards;
+}
+@keyframes pageIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
